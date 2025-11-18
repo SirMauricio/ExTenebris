@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: cc6e6e522ff01a847a1cf9313905cd3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3043570534501770179
+    second: Sprites_Corriendo_0
+  - first:
+      213: -1769443086431558763
+    second: Sprites_Corriendo_1
+  - first:
+      213: 4861495094463606368
+    second: Sprites_Corriendo_2
+  - first:
+      213: -3084742211183906270
+    second: Sprites_Corriendo_3
+  - first:
+      213: -5059704451635205282
+    second: Sprites_Corriendo_4
+  - first:
+      213: -8679150837133553943
+    second: Sprites_Corriendo_5
+  - first:
+      213: 8530283911075827130
+    second: Sprites_Corriendo_6
+  - first:
+      213: 4511780888954357737
+    second: Sprites_Corriendo_7
+  - first:
+      213: -4700987403528876064
+    second: Sprites_Corriendo_8
+  - first:
+      213: -5455654676278859946
+    second: Sprites_Corriendo_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprites_Corriendo_0
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 3335
+        width: 1143
+        height: 1419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3e2dd864fec3a20800000000000000
+      internalID: 3043570534501770179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_1
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 3331
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593e9f643eca177e0800000000000000
+      internalID: -1769443086431558763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_2
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 3313
+        width: 1147
+        height: 1459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06eaec6f700877340800000000000000
+      internalID: 4861495094463606368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_3
+      rect:
+        serializedVersion: 2
+        x: 3591
+        y: 3205
+        width: 843
+        height: 1596
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222fab67d4bc035d0800000000000000
+      internalID: -3084742211183906270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1739
+        width: 989
+        height: 1361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b22d3db9158c9b0800000000000000
+      internalID: -5059704451635205282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_5
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1677
+        width: 959
+        height: 1394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eece983c467d8780800000000000000
+      internalID: -8679150837133553943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_6
+      rect:
+        serializedVersion: 2
+        x: 3335
+        y: 1640
+        width: 1187
+        height: 1335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd87e09508a16670800000000000000
+      internalID: 8530283911075827130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 90
+        width: 773
+        height: 1442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7458660d01d9e30800000000000000
+      internalID: 4511780888954357737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_8
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 107
+        width: 941
+        height: 1363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef43170ddcb2ceb0800000000000000
+      internalID: -4700987403528876064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_Corriendo_9
+      rect:
+        serializedVersion: 2
+        x: 3511
+        y: 91
+        width: 845
+        height: 1369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657233b2afe9944b0800000000000000
+      internalID: -5455654676278859946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprites_Corriendo_0: 3043570534501770179
+      Sprites_Corriendo_1: -1769443086431558763
+      Sprites_Corriendo_2: 4861495094463606368
+      Sprites_Corriendo_3: -3084742211183906270
+      Sprites_Corriendo_4: -5059704451635205282
+      Sprites_Corriendo_5: -8679150837133553943
+      Sprites_Corriendo_6: 8530283911075827130
+      Sprites_Corriendo_7: 4511780888954357737
+      Sprites_Corriendo_8: -4700987403528876064
+      Sprites_Corriendo_9: -5455654676278859946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

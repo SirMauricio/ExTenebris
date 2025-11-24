@@ -28,6 +28,16 @@ public class MovimientoProtagonista : MonoBehaviour
     private bool quiereAtacar = false; // Bandera para capturar la pulsación del ataque.
     public Sprite spriteAtacando; //variable pública para el sprite de ataque
 
+    [Header("Animación")]
+    [SerializeField] private Animator anim;
+    private const string ANIM_SPEED_PARAM = "Speed"; // Usamos el mismo nombre del Animator
+    private const string ANIM_ATTACK_PARAM = "Atacar"; // Usaremos un Trigger para el ataque
+
+    [Header("Retardo Animación")]
+    // Tiempo que la animación de correr se mantiene activa tras soltar la tecla
+    public float tiempoRetardoIdle = 1f;
+    private float _contadorRetardoIdle;
+
     // Componente necesario para los cambios de sprite
     [SerializeField] private SpriteRenderer spriteRenderer;
 
@@ -37,7 +47,9 @@ public class MovimientoProtagonista : MonoBehaviour
     private void Awake()
     {
         rb2D = GetComponent<Rigidbody2D>();
-
+        anim = GetComponent<Animator>();
+        if (anim == null)
+            Debug.LogError("Falta el componente Animator en el Protagonista.");
     }
 
     void Update()
@@ -45,7 +57,7 @@ public class MovimientoProtagonista : MonoBehaviour
         // 1. Captura de Entrada
         entradaHorizontal = Input.GetAxisRaw("Horizontal");
 
-        if (Input.GetButtonDown("Jump"))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             quiereSaltar = true;
         }
@@ -55,7 +67,7 @@ public class MovimientoProtagonista : MonoBehaviour
             quiereAtacar = true;
         }
 
-        ControlarSprites();
+        ControlarAnimaciones();
 
         // Lógica de Muerte por Caída (Llama al script PlayerHealth)
         if (transform.position.y < limiteYDeCaida)
@@ -92,6 +104,12 @@ public class MovimientoProtagonista : MonoBehaviour
             Atacar();
             quiereAtacar = false;
 
+            // DISPARAR EL TRIGGER DE ANIMACIÓN
+            if (anim != null)
+            {
+                anim.SetTrigger(ANIM_ATTACK_PARAM);
+            }
+
             // INICIO DEL TEMPORIZADOR DE ATAQUE
             estaAtacando = true;
             tiempoRestanteAtaque = duracionAtaque;
@@ -112,39 +130,44 @@ public class MovimientoProtagonista : MonoBehaviour
 
     // Funciones de Soporte
 
-    private void ControlarSprites()
+    private void ControlarAnimaciones()
     {
-        // Usaremos la entrada horizontal (si el jugador está presionando una tecla) 
-        // y la detección de suelo/aire.
+        if (anim == null) return;
 
-        bool estaEnElAire = !EstaEnElSuelo() || Mathf.Abs(rb2D.linearVelocity.y) > 0.01f;
+        // La velocidad de input es el valor absoluto de la entrada horizontal
+        float velocidadInput = Mathf.Abs(entradaHorizontal);
 
-        if (estaAtacando) // Usa la nueva variable booleana que se controla con el temporizador
+        if (velocidadInput > 0.01f)
         {
-            spriteRenderer.sprite = spriteAtacando;
-            return;
+            // 1. HAY MOVIMIENTO:
+            // Reseteamos el contador y establecemos Speed a un valor alto (ej. 1.0) 
+            // para que la transición de Correr se active.
+            _contadorRetardoIdle = tiempoRetardoIdle;
+            anim.SetFloat(ANIM_SPEED_PARAM, 1.0f);
         }
-
-        if (estaEnElAire)
+        else // El personaje ha soltado la tecla (velocidadInput es ~ 0)
         {
-            // Prioridad 1: Siempre mostrar el sprite de salto si está en el aire.
-            spriteRenderer.sprite = spriteSaltando;
-        }
-        else
-        {
-            // Prioridad 2: Si está en el suelo.
-
-            // El jugador se está moviendo (usamos entradaHorizontal para una respuesta instantánea al presionar la tecla)
-            if (entradaHorizontal != 0)
+            if (_contadorRetardoIdle > 0)
             {
-                spriteRenderer.sprite = spriteCorriendo;
+                // 2. RETARDO ACTIVO:
+                // Descontamos tiempo. MANTENEMOS la animación de Correr activa
+                // enviando una velocidad > 0.1 al Animator.
+                _contadorRetardoIdle -= Time.deltaTime;
+
+                // Mantenemos la velocidad artificialmente por encima del umbral de 0.1
+                // para evitar que el Animator regrese a Idle.
+                anim.SetFloat(ANIM_SPEED_PARAM, 0.2f);
             }
             else
             {
-                // El jugador está quieto
-                spriteRenderer.sprite = spriteIdle;
+                // 3. RETARDO EXPIRADO:
+                // El tiempo ha terminado. La velocidad debe ser 0 para activar 
+                // la transición Correr -> Idle.
+                anim.SetFloat(ANIM_SPEED_PARAM, 0f);
             }
         }
+
+        // (Lógica de salto o ataque puede ir aquí, si afecta las animaciones)
     }
 
     private void Atacar()

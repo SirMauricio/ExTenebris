@@ -18,7 +18,7 @@ public class VideoSequenceManager : MonoBehaviour
     public Button firstSelectedButton;      // Botón que se enfoca al iniciar el menú
 
     private int currentStep = 0; // 0: Logo, 1: Intro, 2: Finalizado
-    private const string GameSceneName = "GameLevel"; // Nombre de tu escena del primer nivel
+    private const string GameSceneName = "Prologo"; // Nombre de tu escena del primer nivel
 
     void Start()
     {
@@ -67,9 +67,13 @@ public class VideoSequenceManager : MonoBehaviour
     {
         Debug.Log("Activando Menú Interactivo.");
 
+        // ¡PASO CLAVE! Desuscribirse del evento antes de que comience el loop
+        // Esto evita que OnVideoFinished se llame al finalizar cada loop del AnimationMenu.
+        videoPlayer.loopPointReached -= OnVideoFinished;
+
         // 1. Cargar el Video de Fondo en Loop
         videoPlayer.clip = animationMenuLoop;
-        videoPlayer.isLooping = true; // ¡Importante para que no se detenga!
+        videoPlayer.isLooping = true;
         videoPlayer.Play();
 
         // 2. Mostrar los Botones
@@ -78,7 +82,7 @@ public class VideoSequenceManager : MonoBehaviour
             interactiveMenuPanel.SetActive(true);
         }
 
-        // 3. Establecer el Primer Botón Seleccionado (para navegación con teclado/gamepad)
+        // 3. Establecer el Primer Botón Seleccionado
         if (firstSelectedButton != null)
         {
             EventSystem.current.SetSelectedGameObject(null);
@@ -106,12 +110,15 @@ public class VideoSequenceManager : MonoBehaviour
     }
 
     // Opcional: Permitir al jugador saltar la introducción
+    // Opcional: Permitir al jugador saltar la introducción
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Escape))
+        // currentStep < 2 significa que la intro aún no termina
+        if (currentStep < 2 && (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Escape)))
         {
             videoPlayer.Stop();
-            SetupInteractiveMenu();
+            currentStep = 2; // Forzar el paso final
+            SetupInteractiveMenu(); // Ir directamente al menú interactivo
         }
     }
 }

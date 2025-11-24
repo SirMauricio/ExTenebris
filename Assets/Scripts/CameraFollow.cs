@@ -2,35 +2,64 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
-    // Referencia al Transform del jugador (que seguirá la cámara)
+    // --- VARIABLES DE SEGUIMIENTO ---
+    // Referencia al Transform del jugador (se asigna automáticamente en Start)
     public Transform target;
 
-    // Qué tan rápido la cámara debe alcanzar al jugador (para suavizar el movimiento)
-    // Valores típicos: 0.1f a 0.5f.
+    // Qué tan rápido la cámara debe alcanzar al jugador (suavizado)
     [Range(0.01f, 1.0f)]
     public float smoothing = 0.125f;
 
-    // Opcional: Offset para que el jugador no quede exactamente en el centro
+    // Offset: Ajuste de posición (útil para la posición Z)
     public Vector3 offset;
 
-    // Usamos LateUpdate para asegurar que el jugador se mueva primero en Update/FixedUpdate, 
-    // y luego la cámara lo sigue.
+    // --- VARIABLES DE LÍMITE DEL MAPA ---
+    // Define las coordenadas mínimas y máximas que la cámara puede alcanzar.
+    public float minX;
+    public float maxX;
+    public float minY;
+    public float maxY;
+
+    // Busca al jugador al inicio de la escena (soluciona el cambio de escena).
+    void Start()
+    {
+        // 1. Intenta encontrar el objeto con la etiqueta "Player"
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        if (player != null)
+        {
+            // 2. Si lo encuentra, asigna su Transform como el objetivo
+            target = player.transform;
+        }
+        else
+        {
+            Debug.LogError("¡ERROR! El objeto con la etiqueta 'Player' no se encontró en la escena.");
+        }
+    }
+
+    // Se ejecuta al final del ciclo de juego, después de que el jugador se ha movido.
     void LateUpdate()
     {
-        // 1. Calcular la posición deseada de la cámara
-        // La posición deseada es la posición del jugador + el offset
+        if (target == null)
+        {
+            return;
+        }
+
+        // 1. Calcular la posición deseada (posición del jugador + offset)
         Vector3 desiredPosition = target.position + offset;
 
         // 2. Aplicar el suavizado (Lerp)
-        // Lerp mueve gradualmente de la posición actual (transform.position) 
-        // a la posición deseada (desiredPosition).
         Vector3 smoothedPosition = Vector3.Lerp(transform.position, desiredPosition, smoothing);
 
-        // 3. Aplicar la posición suavizada a la cámara
-        transform.position = smoothedPosition;
+        // 3. APLICAR LÍMITES (CLAMPEO)
+        // Restringe el valor de X entre minX y maxX
+        float clampedX = Mathf.Clamp(smoothedPosition.x, minX, maxX);
 
-        // Opcional: Si necesitas que la cámara solo siga en X y Y, y mantenga su Z original:
-        // smoothedPosition.z = transform.position.z; 
-        // transform.position = smoothedPosition;
+        // Restringe el valor de Y entre minY y maxY
+        float clampedY = Mathf.Clamp(smoothedPosition.y, minY, maxY);
+
+        // 4. Aplicar la posición final (usando los valores restringidos)
+        // La Z se mantiene controlada por el offset inicial.
+        transform.position = new Vector3(clampedX, clampedY, smoothedPosition.z);
     }
 }

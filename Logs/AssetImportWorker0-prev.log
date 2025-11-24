@@ -1,9 +1,9 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.0b4-d9367c4960a7' branch; Version is '6000.3.0b5 (d8efd0de5abc) revision 14217168'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'es' Physical Memory: 14285 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mauri" at "2025-11-24T03:50:52.2570045Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-[Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mauri" at "2025-11-18T15:23:14.7148634Z"
-Date: 2025-11-18T15:23:14Z
+Date: 2025-11-24T03:50:52Z
 
 COMMAND LINE ARGUMENTS:
 D:\Program Files\Unity\Hub\Editor\6000.3.0b5\Editor\Unity.exe
@@ -17,7 +17,7 @@ D:/mauri/Documents/UnityProjects/Actividad1
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-59991
+56249
 -licensingIpc
 LicenseClient-mauri
 -job-worker-count
@@ -65,27 +65,16 @@ D:/mauri/Documents/UnityProjects/Actividad1
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [5264]  Target information:
+Player connection [29004]  Target information:
 
-Player connection [5264]  * "[IP] 192.168.100.39 [Port] 0 [Flags] 2 [Guid] 2956332282 [EditorId] 2956332282 [Version] 1048832 [Id] WindowsEditor(7,Cheems) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29004]  * "[IP] 192.168.100.39 [Port] 0 [Flags] 2 [Guid] 507843712 [EditorId] 507843712 [Version] 1048832 [Id] WindowsEditor(7,Cheems) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [5264] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [5264] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [29004] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [29004] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 1
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13704, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.17.3+a4e98f1
-  Session Id:              e57a57f836bb421ead73c279c56d504e
-  Correlation Id:          659627a6bc86d8aca0f9ca74c7762e9c
-  External correlation Id: 6279970370401269928
-  Machine Id:              M0jBzTFxXLuJyh4mN5AK+4AeKg8=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mauri" (connect: 0.01s, validation: 0.04s, handshake: 4.54s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mauri-notifications" at "2025-11-18T15:23:19.3083173Z"
-[Licensing::Module] Licensing Background thread has ended after 4.64s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -93,7 +82,18 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 931.49 ms, found 4 plugins.
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 26040, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              df226cdc63c34b5498d2b3202b05ba28
+  Correlation Id:          8831621918979270615bc0a145c7eb8a
+  External correlation Id: 1472673832670310020
+  Machine Id:              M0jBzTFxXLuJyh4mN5AK+4AeKg8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mauri" (connect: 0.00s, validation: 0.02s, handshake: 0.86s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mauri-notifications" at "2025-11-24T03:50:53.1443939Z"
+[Licensing::Module] Licensing Background thread has ended after 0.89s
+Refreshing native plugins compatible for Editor in 149.48 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.0b5 (d8efd0de5abc)
 [Subsystems] Discovering subsystems at path D:/Program Files/Unity/Hub/Editor/6000.3.0b5/Editor/Data/Resources/UnitySubsystems
@@ -109,12 +109,12 @@ Initialize mono
 Mono path[0] = 'D:/Program Files/Unity/Hub/Editor/6000.3.0b5/Editor/Data/Managed'
 Mono path[1] = 'D:/Program Files/Unity/Hub/Editor/6000.3.0b5/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/Program Files/Unity/Hub/Editor/6000.3.0b5/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56528
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56892
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/Program Files/Unity/Hub/Editor/6000.3.0b5/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 1.675713 seconds.
-- Loaded All Assemblies, in 46.908 seconds
+Registered in 0.065140 seconds.
+- Loaded All Assemblies, in  5.075 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
 Package Manager log level set to [2]
@@ -124,37 +124,37 @@ Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-- Finished resetting the current domain, in  5.428 seconds
-Domain Reload Profiling: 52333ms
-	BeginReloadAssembly (33193ms)
+- Finished resetting the current domain, in  5.113 seconds
+Domain Reload Profiling: 10148ms
+	BeginReloadAssembly (3054ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (3ms)
-	RebuildCommonClasses (3552ms)
-	RebuildNativeTypeToScriptingClass (77ms)
-	initialDomainReloadingComplete (2196ms)
-	LoadAllAssembliesAndSetupDomain (7885ms)
-		LoadAssemblies (33191ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (188ms)
+	RebuildNativeTypeToScriptingClass (49ms)
+	initialDomainReloadingComplete (376ms)
+	LoadAllAssembliesAndSetupDomain (1364ms)
+		LoadAssemblies (3023ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (7651ms)
-			TypeCache.Refresh (7644ms)
-				TypeCache.ScanAssembly (6187ms)
-			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (5430ms)
+		AnalyzeDomain (1347ms)
+			TypeCache.Refresh (1340ms)
+				TypeCache.ScanAssembly (1277ms)
+			BuildScriptInfoCaches (1ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (5117ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (4708ms)
+		SetupLoadedEditorAssemblies (4920ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (563ms)
-			SetLoadedEditorAssemblies (21ms)
-			BeforeProcessingInitializeOnLoad (2010ms)
-			ProcessInitializeOnLoadAttributes (990ms)
-			ProcessInitializeOnLoadMethodAttributes (1123ms)
+			InitializePlatformSupportModulesInManaged (295ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (350ms)
+			ProcessInitializeOnLoadAttributes (729ms)
+			ProcessInitializeOnLoadMethodAttributes (3536ms)
 			AfterProcessingInitializeOnLoad (0ms)
-			EditorAssembliesLoaded (1ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
 ========================================================================
@@ -167,8 +167,8 @@ Begin MonoManager ReloadAssembly
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in 58.035 seconds
-Refreshing native plugins compatible for Editor in 11.90 ms, found 4 plugins.
+- Loaded All Assemblies, in  6.227 seconds
+Refreshing native plugins compatible for Editor in 9.86 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -177,76 +177,1116 @@ Mono: successfully reloaded assembly
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-- Finished resetting the current domain, in 18.901 seconds
-Domain Reload Profiling: 76931ms
-	BeginReloadAssembly (1554ms)
+- Finished resetting the current domain, in  4.425 seconds
+Domain Reload Profiling: 10591ms
+	BeginReloadAssembly (1349ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (33ms)
+		DisableScriptedObjects (49ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (250ms)
-	RebuildCommonClasses (367ms)
-	RebuildNativeTypeToScriptingClass (222ms)
-	initialDomainReloadingComplete (674ms)
-	LoadAllAssembliesAndSetupDomain (55211ms)
-		LoadAssemblies (52763ms)
+		CreateAndSetChildDomain (130ms)
+	RebuildCommonClasses (157ms)
+	RebuildNativeTypeToScriptingClass (37ms)
+	initialDomainReloadingComplete (193ms)
+	LoadAllAssembliesAndSetupDomain (4429ms)
+		LoadAssemblies (4350ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3255ms)
-			TypeCache.Refresh (2851ms)
-				TypeCache.ScanAssembly (2789ms)
-			BuildScriptInfoCaches (291ms)
-			ResolveRequiredComponents (98ms)
-	FinalizeReload (18903ms)
+		AnalyzeDomain (878ms)
+			TypeCache.Refresh (649ms)
+				TypeCache.ScanAssembly (605ms)
+			BuildScriptInfoCaches (184ms)
+			ResolveRequiredComponents (34ms)
+	FinalizeReload (4426ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (17079ms)
+		SetupLoadedEditorAssemblies (3485ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (8ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (9909ms)
-			ProcessInitializeOnLoadAttributes (5098ms)
-			ProcessInitializeOnLoadMethodAttributes (2040ms)
-			AfterProcessingInitializeOnLoad (9ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (698ms)
+			ProcessInitializeOnLoadAttributes (1670ms)
+			ProcessInitializeOnLoadMethodAttributes (1050ms)
+			AfterProcessingInitializeOnLoad (53ms)
 			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (27ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.30 seconds
-Refreshing native plugins compatible for Editor in 13.81 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (18ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.13 seconds
+Refreshing native plugins compatible for Editor in 20.94 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6860 unused Assets / (3.7 MB). Loaded Objects now: 7694.
-Memory consumption went from 147.3 MB to 143.6 MB.
-Total: 41.601000 ms (FindLiveObjects: 5.628400 ms CreateObjectMapping: 2.799100 ms MarkObjects: 25.040900 ms  DeleteObjects: 8.129900 ms)
+Unloading 6862 unused Assets / (5.6 MB). Loaded Objects now: 7696.
+Memory consumption went from 147.2 MB to 141.7 MB.
+Total: 76.413400 ms (FindLiveObjects: 4.003700 ms CreateObjectMapping: 4.680700 ms MarkObjects: 43.518500 ms  DeleteObjects: 24.206900 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1504.991079 seconds.
-  path: Assets/Scenes/IntroMenu.unity
-  artifactKey: Guid(94c7d00a8d9fccc4ab06ebe2e285789a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/IntroMenu.unity using Guid(94c7d00a8d9fccc4ab06ebe2e285789a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '26f9a382ea1fb15f014351f2303ad709') in 0.4436506 seconds
+  Time since last request: 474327.474800 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná6.png
+  artifactKey: Guid(fec56af1fbd73614e9ca46e84cfc631c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná6.png using Guid(fec56af1fbd73614e9ca46e84cfc631c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9a6825925566e5460c6e6f887b21612f') in 0.868234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png
+  artifactKey: Guid(096a090e37b531b41a632771300483f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png using Guid(096a090e37b531b41a632771300483f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '40be15e77fcd1ba6fe78b308a2273436') in 0.0764285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png
+  artifactKey: Guid(096a090e37b531b41a632771300483f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png using Guid(096a090e37b531b41a632771300483f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2ff1285ae5f06d81832e05b7895c77e1') in 0.1749712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná7.png
+  artifactKey: Guid(ac030827ff30e6e4b9b6e4d4770f66aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná7.png using Guid(ac030827ff30e6e4b9b6e4d4770f66aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f8246ff74b4bad3dec8698ed6aaa2525') in 0.0556764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná5.png
+  artifactKey: Guid(6c2dfed3f0eff1747834c810ec25685a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná5.png using Guid(6c2dfed3f0eff1747834c810ec25685a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4420f133012222ec3a94da765a9ba029') in 0.0513823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná2_1.png
+  artifactKey: Guid(095951f2cb63b0d43be86ebd3be1c7a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná2_1.png using Guid(095951f2cb63b0d43be86ebd3be1c7a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be309cf68d1c649c05b94716e85451bc') in 0.0739021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná1.png
+  artifactKey: Guid(cd501a3628f6b2548a7a50ad4a2f890d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná1.png using Guid(cd501a3628f6b2548a7a50ad4a2f890d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '603c99fe340fc33a2418281b568870a0') in 0.1608021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.777336 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná3.png
+  artifactKey: Guid(41cdbb160bc4f9649a45a0c037f4599f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná3.png using Guid(41cdbb160bc4f9649a45a0c037f4599f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a64b2167e5306d3acd44af9d733759b4') in 0.0635014 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.723651 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral1.png
+  artifactKey: Guid(7c3408a26f5b9a04789f1dc8d1a4fbcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral1.png using Guid(7c3408a26f5b9a04789f1dc8d1a4fbcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '24c94f0cccdbda6fe107de976c9b7d99') in 0.0716803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral9.png
+  artifactKey: Guid(ff73b406964180f4a914d821e05b8fd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral9.png using Guid(ff73b406964180f4a914d821e05b8fd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95b7d20db2a906fc18cc49b9b85be32e') in 0.2561828 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral3.png
+  artifactKey: Guid(a4ddf183e0fae70458523e70b93b2064) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral3.png using Guid(a4ddf183e0fae70458523e70b93b2064) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cf73a75e5b511bfabe4a74368ee3b93b') in 0.0422569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites
+  artifactKey: Guid(bde0b87372233f14788d4638836b8b4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites using Guid(bde0b87372233f14788d4638836b8b4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9eb93ed1c33b7b0a43a41b4f0ac9e7ab') in 0.0798592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral6.png
+  artifactKey: Guid(69f085d3a982150408843eb9cd902eb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral6.png using Guid(69f085d3a982150408843eb9cd902eb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8261d334683a00b3e59a0593e718464a') in 0.0454129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral7.png
+  artifactKey: Guid(8e05c7705d592a248bdfc816f537dbc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral7.png using Guid(8e05c7705d592a248bdfc816f537dbc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9e2a7cdc4da4536f2bc49e67c99e7131') in 0.0335775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral8.png
+  artifactKey: Guid(974b4cfba749f634a8546b1905f6cb7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral8.png using Guid(974b4cfba749f634a8546b1905f6cb7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3e1b67d8bb9547da09c931d1740a5606') in 0.0432181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral2.png
+  artifactKey: Guid(2752e29db4780bd4b9ddbab5d20f2bc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral2.png using Guid(2752e29db4780bd4b9ddbab5d20f2bc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '190deb9a5587667f6517e1817469b3b4') in 0.1139069 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral5.png
+  artifactKey: Guid(844a61a5960101043a4819edb06cac74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral5.png using Guid(844a61a5960101043a4819edb06cac74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0c310ad753601dadcd8cec9b473a39d') in 0.12528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral4.png
+  artifactKey: Guid(273baaaf54b6b9a4d98eee00a7f4e888) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral4.png using Guid(273baaaf54b6b9a4d98eee00a7f4e888) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '289e67538b6bd1cc9727e0c61bbcd095') in 0.0573284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.769053 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites
+  artifactKey: Guid(8af2b640bfd71054da807b8ed0ffa716) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites using Guid(8af2b640bfd71054da807b8ed0ffa716) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fbe6db08c512a689de2382cd77916ebe') in 0.0696241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000358 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida6.png
+  artifactKey: Guid(7c9e57e8ec3d1434c946d07fb3d3254c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida6.png using Guid(7c9e57e8ec3d1434c946d07fb3d3254c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9afb7ce2407703ffd7e7dc4f8c6bc0e3') in 0.1367317 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida4.png
+  artifactKey: Guid(c045678e8ac9090418d8247b06eb027d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida4.png using Guid(c045678e8ac9090418d8247b06eb027d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '96f79ccbfdbe85272023f11af514c415') in 0.0615735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida3.png
+  artifactKey: Guid(9502aeced64d3ca48b2780e4fc84c7a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida3.png using Guid(9502aeced64d3ca48b2780e4fc84c7a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49799fdc674102903165d958db3a3407') in 0.0412123 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida2.png
+  artifactKey: Guid(c182d495693c4624ba5553851b24f18f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida2.png using Guid(c182d495693c4624ba5553851b24f18f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e02f6f21f8f653779b144586fab35455') in 0.0924892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida1.png
+  artifactKey: Guid(ec8b1b3bd05d4ee4ab8c168905ee825b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida1.png using Guid(ec8b1b3bd05d4ee4ab8c168905ee825b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f194cbcceccee6994dfb66a1cc81719f') in 0.0542396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida5.png
+  artifactKey: Guid(7d962ce43178a3144b9c0a67a138c8e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida5.png using Guid(7d962ce43178a3144b9c0a67a138c8e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5db4b03340a9208cb5735da93690cfea') in 0.0633414 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida7.png
+  artifactKey: Guid(74e7f83dfa1d94542b3c461fe173853b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida7.png using Guid(74e7f83dfa1d94542b3c461fe173853b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce534bff0ef686d2102de18f8749fa82') in 0.0575698 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida8.png
+  artifactKey: Guid(15c7ecd7146d62a47b34c1ce9e224725) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida8.png using Guid(15c7ecd7146d62a47b34c1ce9e224725) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1827febb5afa5b01d8e0874a7cd0d1a5') in 0.0555552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.266645 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Sprites_GemaRota.png
+  artifactKey: Guid(d09da56b418de6c41b831795b84881dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Sprites_GemaRota.png using Guid(d09da56b418de6c41b831795b84881dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5567a17c7d5536514c7f98a27870ea92') in 0.0829636 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 487.205671 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites
+  artifactKey: Guid(bde0b87372233f14788d4638836b8b4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites using Guid(bde0b87372233f14788d4638836b8b4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a0a7ce1cc56e6e57b6d3a682b449ecc5') in 0.0029231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 46.409310 seconds.
+  path: Assets/Sprites/HUD/VitalGeneralAnimation.anim
+  artifactKey: Guid(f91c017dd7eebfe4d83db0a652d125ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/VitalGeneralAnimation.anim using Guid(f91c017dd7eebfe4d83db0a652d125ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4aeddb5b644f0692cda6769797c6deca') in 0.1025026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Sprites/HUD/VitalGeneral.controller
+  artifactKey: Guid(6e7275e191466a342b0ebceae700eda4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/VitalGeneral.controller using Guid(6e7275e191466a342b0ebceae700eda4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '84112482c73052ee979af0b2ee8620ac') in 0.1161139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 300.246108 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida1.png
+  artifactKey: Guid(ec8b1b3bd05d4ee4ab8c168905ee825b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida1.png using Guid(ec8b1b3bd05d4ee4ab8c168905ee825b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '224fbaf224e7ff75761c040b99f9bf2c') in 0.3345863 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida6.png
+  artifactKey: Guid(7c9e57e8ec3d1434c946d07fb3d3254c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida6.png using Guid(7c9e57e8ec3d1434c946d07fb3d3254c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ed24aff2e7f4551c6a99768f914d741') in 0.0602351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida2.png
+  artifactKey: Guid(c182d495693c4624ba5553851b24f18f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida2.png using Guid(c182d495693c4624ba5553851b24f18f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8378ef788ec669e36fa9d78a4a15339e') in 0.0493378 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida7.png
+  artifactKey: Guid(74e7f83dfa1d94542b3c461fe173853b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida7.png using Guid(74e7f83dfa1d94542b3c461fe173853b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0715041dcf64c23a453cea131161c30b') in 0.0550998 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida3.png
+  artifactKey: Guid(9502aeced64d3ca48b2780e4fc84c7a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida3.png using Guid(9502aeced64d3ca48b2780e4fc84c7a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c10182056ef12b9f582926128b07d677') in 0.0807064 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida8.png
+  artifactKey: Guid(15c7ecd7146d62a47b34c1ce9e224725) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida8.png using Guid(15c7ecd7146d62a47b34c1ce9e224725) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '124cc12d5765587485ba6ebebd30f416') in 0.0575264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000396 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida5.png
+  artifactKey: Guid(7d962ce43178a3144b9c0a67a138c8e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida5.png using Guid(7d962ce43178a3144b9c0a67a138c8e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f20f47f8536dec03bccc4384cba1d097') in 0.0624802 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida4.png
+  artifactKey: Guid(c045678e8ac9090418d8247b06eb027d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/Sprite_Vida4.png using Guid(c045678e8ac9090418d8247b06eb027d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17e84f53c88d5aa4db199e899741852e') in 0.1474104 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 170.683880 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral10.png
+  artifactKey: Guid(4f95c6d4d28eeb444b7475d7358fb2c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral10.png using Guid(4f95c6d4d28eeb444b7475d7358fb2c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '94bd62818f4367b5a42d30a0de543d52') in 0.1252511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.846018 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral10.png
+  artifactKey: Guid(4f95c6d4d28eeb444b7475d7358fb2c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Spirte_IndicadorGeneral10.png using Guid(4f95c6d4d28eeb444b7475d7358fb2c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd76da22a6f2c3a1025fda95a4c52ea21') in 0.1127418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 506.681497 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites
+  artifactKey: Guid(8af2b640bfd71054da807b8ed0ffa716) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites using Guid(8af2b640bfd71054da807b8ed0ffa716) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd5c95e0bfdc89bff7aad9706553e1bae') in 0.00296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.060937 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/VidaRecibeDanoAnim.anim
+  artifactKey: Guid(c7d4285ada7c6154b9ba027b5c436a54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/VidaRecibeDanoAnim.anim using Guid(c7d4285ada7c6154b9ba027b5c436a54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e7829056cf02b6eafc411f73bf286bb') in 0.0720467 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000035 seconds.
-  path: Assets/New Render Texture.renderTexture
-  artifactKey: Guid(3e74b51f4cddad943b1d165a5803f6db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/New Render Texture.renderTexture using Guid(3e74b51f4cddad943b1d165a5803f6db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e2eb02b9b578f836d41567a1fbb0d8e') in 0.325539 seconds
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/VidaBarra_Relleno.controller
+  artifactKey: Guid(96912bc40834c7f48abdac8053de610f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/VidaBarra_Relleno.controller using Guid(96912bc40834c7f48abdac8053de610f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60abdf0c20ef19e1ef682cb9f60397a0') in 0.0381466 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000070 seconds.
-  path: Assets/_Recovery/0 (3).unity
-  artifactKey: Guid(879560fae47315040b6379c280dd7b3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/_Recovery/0 (3).unity using Guid(879560fae47315040b6379c280dd7b3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2bd3b20ce014f2ab9b0c1d9512a0359e') in 0.0836366 seconds
+  Time since last request: 155.272929 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/VidaBarra_Relleno.controller
+  artifactKey: Guid(96912bc40834c7f48abdac8053de610f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/VidaBarra_Relleno.controller using Guid(96912bc40834c7f48abdac8053de610f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68c5f2f99c1ff5f8509a58b1e72bfb87') in 0.0048698 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000248 seconds.
-  path: Assets/MenuRenderTexture.renderTexture
-  artifactKey: Guid(b918918349f350c4c9a2cc850856a3be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/MenuRenderTexture.renderTexture using Guid(b918918349f350c4c9a2cc850856a3be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '404d82bfecc8a4e63b447647bdf25228') in 0.0717872 seconds
+  Time since last request: 30.715077 seconds.
+  path: Assets/Sprites/HUD/HUD_Vida_Sprites/VidaRecibeDanoAnim.anim
+  artifactKey: Guid(c7d4285ada7c6154b9ba027b5c436a54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vida_Sprites/VidaRecibeDanoAnim.anim using Guid(c7d4285ada7c6154b9ba027b5c436a54) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c5337ae91c9ed52c4be24483d734fc20') in 0.0041612 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 295.069414 seconds.
+  path: Assets/Scripts/ScriptsHUD
+  artifactKey: Guid(903ad812e5fd52048b77b4daaf78fd59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD using Guid(903ad812e5fd52048b77b4daaf78fd59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '245e92a9b44ad11d3cf865527be3c1ab') in 0.0043316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.581400 seconds.
+  path: Assets/Scripts/ScriptsHUD
+  artifactKey: Guid(903ad812e5fd52048b77b4daaf78fd59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD using Guid(903ad812e5fd52048b77b4daaf78fd59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bedfde71ac38a9836e215cf3b8997a7a') in 0.0421075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 10.38 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6849 unused Assets / (4.5 MB). Loaded Objects now: 7714.
+Memory consumption went from 146.5 MB to 142.0 MB.
+Total: 25.068700 ms (FindLiveObjects: 1.362900 ms CreateObjectMapping: 1.535300 ms MarkObjects: 16.218900 ms  DeleteObjects: 5.949300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 19.393380 seconds.
+  path: Assets/Scripts/ScriptsHUD/HUDManager.cs
+  artifactKey: Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/HUDManager.cs using Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ebd3198e7ecb6c5240a8be3c09e3fd23') in 0.0719928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 17.72 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6850 unused Assets / (4.5 MB). Loaded Objects now: 7715.
+Memory consumption went from 146.6 MB to 142.1 MB.
+Total: 32.953300 ms (FindLiveObjects: 2.662200 ms CreateObjectMapping: 5.664300 ms MarkObjects: 18.250800 ms  DeleteObjects: 6.373300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 22.330616 seconds.
+  path: Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs
+  artifactKey: Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs using Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8612e5e6fe2731356ce277f429a6d266') in 0.0511012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs
+  artifactKey: Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs using Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc1f2c99f37c8725b523b3d26dd392d5') in 0.0022913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in 10.452 seconds
+Refreshing native plugins compatible for Editor in 12.10 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  2.571 seconds
+Domain Reload Profiling: 12921ms
+	BeginReloadAssembly (5893ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (784ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (1893ms)
+	RebuildCommonClasses (172ms)
+	RebuildNativeTypeToScriptingClass (83ms)
+	initialDomainReloadingComplete (305ms)
+	LoadAllAssembliesAndSetupDomain (3894ms)
+		LoadAssemblies (4207ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1062ms)
+			TypeCache.Refresh (153ms)
+				TypeCache.ScanAssembly (2ms)
+			BuildScriptInfoCaches (818ms)
+			ResolveRequiredComponents (32ms)
+	FinalizeReload (2573ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2049ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (619ms)
+			ProcessInitializeOnLoadAttributes (1055ms)
+			ProcessInitializeOnLoadMethodAttributes (309ms)
+			AfterProcessingInitializeOnLoad (49ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (48ms)
+Refreshing native plugins compatible for Editor in 20.58 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6861 unused Assets / (4.6 MB). Loaded Objects now: 7718.
+Memory consumption went from 149.1 MB to 144.5 MB.
+Total: 38.253500 ms (FindLiveObjects: 3.402400 ms CreateObjectMapping: 4.475800 ms MarkObjects: 21.569200 ms  DeleteObjects: 8.803000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 409.215519 seconds.
+  path: Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs
+  artifactKey: Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs using Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '62ab11d7f53d15cc74bff440f66f5a7e') in 0.0456834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 17.97 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6850 unused Assets / (4.5 MB). Loaded Objects now: 7718.
+Memory consumption went from 149.3 MB to 144.8 MB.
+Total: 32.808900 ms (FindLiveObjects: 2.518700 ms CreateObjectMapping: 2.583200 ms MarkObjects: 19.159600 ms  DeleteObjects: 8.544400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 8.52 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6850 unused Assets / (4.2 MB). Loaded Objects now: 7718.
+Memory consumption went from 149.3 MB to 145.1 MB.
+Total: 25.536100 ms (FindLiveObjects: 1.510700 ms CreateObjectMapping: 2.687700 ms MarkObjects: 11.901200 ms  DeleteObjects: 9.433900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 486.655008 seconds.
+  path: Assets/Scripts/ScriptsHUD/HUDManager.cs
+  artifactKey: Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/HUDManager.cs using Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '317cb6ec4f4d157afdb8303326f0c1ed') in 0.0027232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.401700 seconds.
+  path: Assets/Scripts/ScriptsHUD/HUDManager.cs
+  artifactKey: Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/HUDManager.cs using Guid(26351fafaae1f8e4db187a4c5ea9ac85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cce134b65dcc430ee272eff8c8ef2c4b') in 0.4969138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs
+  artifactKey: Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/vidaBarraSprite.cs using Guid(59e4f14f4c9cb144080227ff17a7390d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '556cbcaec4eb8421913e0adb04a2afa0') in 0.062242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 46.24 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6851 unused Assets / (4.8 MB). Loaded Objects now: 7719.
+Memory consumption went from 149.3 MB to 144.5 MB.
+Total: 148.104500 ms (FindLiveObjects: 3.686500 ms CreateObjectMapping: 4.157100 ms MarkObjects: 123.804600 ms  DeleteObjects: 16.453100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 15.374600 seconds.
+  path: Assets/Scripts/ScriptsHUD/manaBarraSprite.cs
+  artifactKey: Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/manaBarraSprite.cs using Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8a56c1b7ab72963161ab5cef24a6fcad') in 0.0923192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Scripts/ScriptsHUD/manaBarraSprite.cs
+  artifactKey: Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/manaBarraSprite.cs using Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '52e08863ca53760f592ba6842056ffa9') in 0.1403557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 11.37 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6851 unused Assets / (4.3 MB). Loaded Objects now: 7719.
+Memory consumption went from 149.3 MB to 145.0 MB.
+Total: 29.434800 ms (FindLiveObjects: 2.206600 ms CreateObjectMapping: 2.839900 ms MarkObjects: 16.481000 ms  DeleteObjects: 7.904300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 30.236613 seconds.
+  path: Assets/Scripts/ScriptsHUD/manaBarraSprite.cs
+  artifactKey: Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/manaBarraSprite.cs using Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b6e21a6a695589967116164514f2b8b0') in 0.0019065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000144 seconds.
+  path: Assets/Scripts/ScriptsHUD/manaBarraSprite.cs
+  artifactKey: Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/manaBarraSprite.cs using Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ab9cb322bc56c5dc110e1a1c6d2560f9') in 0.098136 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in 10.531 seconds
+Refreshing native plugins compatible for Editor in 12.78 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  2.441 seconds
+Domain Reload Profiling: 12881ms
+	BeginReloadAssembly (3914ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (1255ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (208ms)
+	RebuildCommonClasses (546ms)
+	RebuildNativeTypeToScriptingClass (162ms)
+	initialDomainReloadingComplete (343ms)
+	LoadAllAssembliesAndSetupDomain (5473ms)
+		LoadAssemblies (5381ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (2027ms)
+			TypeCache.Refresh (40ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (1900ms)
+			ResolveRequiredComponents (71ms)
+	FinalizeReload (2442ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1931ms)
+			LogAssemblyErrors (75ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (626ms)
+			ProcessInitializeOnLoadAttributes (896ms)
+			ProcessInitializeOnLoadMethodAttributes (267ms)
+			AfterProcessingInitializeOnLoad (49ms)
+			EditorAssembliesLoaded (2ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 27.49 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6862 unused Assets / (5.0 MB). Loaded Objects now: 7722.
+Memory consumption went from 149.2 MB to 144.2 MB.
+Total: 47.808100 ms (FindLiveObjects: 2.624600 ms CreateObjectMapping: 6.726900 ms MarkObjects: 26.486500 ms  DeleteObjects: 11.966500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 44.914897 seconds.
+  path: Assets/Scripts/ScriptsHUD/manaBarraSprite.cs
+  artifactKey: Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/manaBarraSprite.cs using Guid(0a41e63e6dc3d01419d79596b6c57e03) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8dd7325906f9c8fa7430b9e8dd70d606') in 0.0123402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.195829 seconds.
+  path: Assets/Scripts/ScriptsHabilidades
+  artifactKey: Guid(2f37b68321a16c947a6539f8fa73b183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHabilidades using Guid(2f37b68321a16c947a6539f8fa73b183) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '437f4c74b3dcace6696f05fca6b18035') in 0.0023649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.532514 seconds.
+  path: Assets/Scripts/ScriptsHabilidades
+  artifactKey: Guid(2f37b68321a16c947a6539f8fa73b183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHabilidades using Guid(2f37b68321a16c947a6539f8fa73b183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6e7a727fe12387d020d509da49441940') in 0.2614918 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 54.56 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6852 unused Assets / (2.8 MB). Loaded Objects now: 7723.
+Memory consumption went from 149.3 MB to 146.6 MB.
+Total: 101.189800 ms (FindLiveObjects: 2.645200 ms CreateObjectMapping: 21.482300 ms MarkObjects: 66.064500 ms  DeleteObjects: 10.995400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  4.844 seconds
+Refreshing native plugins compatible for Editor in 16.56 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  5.726 seconds
+Domain Reload Profiling: 10515ms
+	BeginReloadAssembly (1367ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (81ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (150ms)
+	RebuildCommonClasses (221ms)
+	RebuildNativeTypeToScriptingClass (84ms)
+	initialDomainReloadingComplete (194ms)
+	LoadAllAssembliesAndSetupDomain (2920ms)
+		LoadAssemblies (2365ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1178ms)
+			TypeCache.Refresh (45ms)
+				TypeCache.ScanAssembly (16ms)
+			BuildScriptInfoCaches (1075ms)
+			ResolveRequiredComponents (41ms)
+	FinalizeReload (5729ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (4876ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (91ms)
+			BeforeProcessingInitializeOnLoad (2060ms)
+			ProcessInitializeOnLoadAttributes (2220ms)
+			ProcessInitializeOnLoadMethodAttributes (406ms)
+			AfterProcessingInitializeOnLoad (86ms)
+			EditorAssembliesLoaded (2ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (74ms)
+Refreshing native plugins compatible for Editor in 16.31 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6863 unused Assets / (5.0 MB). Loaded Objects now: 7726.
+Memory consumption went from 149.2 MB to 144.3 MB.
+Total: 33.326200 ms (FindLiveObjects: 1.863800 ms CreateObjectMapping: 2.248000 ms MarkObjects: 19.220300 ms  DeleteObjects: 9.990400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 97.404396 seconds.
+  path: Assets/Scripts/ScriptsHabilidades/PactoDeNoAgresion.cs
+  artifactKey: Guid(8cfbe3c32ca3fd8459e2c7031b4e249a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHabilidades/PactoDeNoAgresion.cs using Guid(8cfbe3c32ca3fd8459e2c7031b4e249a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf66aab949fbc666bd7f935898f46fe1') in 0.0102103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 208.601820 seconds.
+  path: Assets/Scripts/ScriptsHabilidades/PactoDeNoAgresion.cs
+  artifactKey: Guid(8cfbe3c32ca3fd8459e2c7031b4e249a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHabilidades/PactoDeNoAgresion.cs using Guid(8cfbe3c32ca3fd8459e2c7031b4e249a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6718f06a1314ec16d90b97519c5a9566') in 0.5330843 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 28.12 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6853 unused Assets / (6.6 MB). Loaded Objects now: 7727.
+Memory consumption went from 149.4 MB to 142.8 MB.
+Total: 387.604700 ms (FindLiveObjects: 72.567100 ms CreateObjectMapping: 28.662500 ms MarkObjects: 51.972900 ms  DeleteObjects: 234.397800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 77.45 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6853 unused Assets / (3.5 MB). Loaded Objects now: 7727.
+Memory consumption went from 149.4 MB to 145.9 MB.
+Total: 30.038400 ms (FindLiveObjects: 2.456800 ms CreateObjectMapping: 3.661400 ms MarkObjects: 19.422800 ms  DeleteObjects: 4.494100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 27.855299 seconds.
+  path: Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs
+  artifactKey: Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs using Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1838be87eefa0bc9503bac8810954668') in 6.5208101 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 16.55 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6853 unused Assets / (4.8 MB). Loaded Objects now: 7727.
+Memory consumption went from 149.4 MB to 144.6 MB.
+Total: 40.037600 ms (FindLiveObjects: 3.531400 ms CreateObjectMapping: 3.236200 ms MarkObjects: 20.476000 ms  DeleteObjects: 12.791400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.750501 seconds.
+  path: Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs
+  artifactKey: Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs using Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '43f4a5ac062b10ba7b4ea1c9dc051581') in 0.1022704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs
+  artifactKey: Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs using Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4d00e612db33dc7535bb19ce417f99b3') in 0.00282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  4.256 seconds
+Refreshing native plugins compatible for Editor in 10.31 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  4.340 seconds
+Domain Reload Profiling: 8549ms
+	BeginReloadAssembly (996ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (80ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (155ms)
+	RebuildCommonClasses (135ms)
+	RebuildNativeTypeToScriptingClass (40ms)
+	initialDomainReloadingComplete (144ms)
+	LoadAllAssembliesAndSetupDomain (2893ms)
+		LoadAssemblies (2678ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (715ms)
+			TypeCache.Refresh (22ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (647ms)
+			ResolveRequiredComponents (36ms)
+	FinalizeReload (4341ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3881ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (588ms)
+			ProcessInitializeOnLoadAttributes (2986ms)
+			ProcessInitializeOnLoadMethodAttributes (250ms)
+			AfterProcessingInitializeOnLoad (40ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Refreshing native plugins compatible for Editor in 1236.68 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6864 unused Assets / (4.5 MB). Loaded Objects now: 7730.
+Memory consumption went from 149.3 MB to 144.8 MB.
+Total: 54.073000 ms (FindLiveObjects: 7.928100 ms CreateObjectMapping: 3.817100 ms MarkObjects: 31.571400 ms  DeleteObjects: 10.751800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 38.210489 seconds.
+  path: Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs
+  artifactKey: Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ScriptsHUD/EscudoVisual_HUD.cs using Guid(b4ab35c1c51e59d4fab7ae7737a05187) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ce4c3f77a321701c8ac88800972143b') in 0.0123189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 263.168786 seconds.
+  path: Assets/Sprites/HUD/HUD_Vitales_Sprites/Sprites_GemaRota.png
+  artifactKey: Guid(d09da56b418de6c41b831795b84881dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Vitales_Sprites/Sprites_GemaRota.png using Guid(d09da56b418de6c41b831795b84881dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3f8bcb320a89317c9a46e22ec4f4568') in 0.8348795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.904052 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná1.png
+  artifactKey: Guid(cd501a3628f6b2548a7a50ad4a2f890d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná1.png using Guid(cd501a3628f6b2548a7a50ad4a2f890d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '77ca91bdf439e7b1f5ff357dc8f0407c') in 0.0578706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná6.png
+  artifactKey: Guid(fec56af1fbd73614e9ca46e84cfc631c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná6.png using Guid(fec56af1fbd73614e9ca46e84cfc631c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '903a0d4890e11d09271093db47506b5d') in 0.11788 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná7.png
+  artifactKey: Guid(ac030827ff30e6e4b9b6e4d4770f66aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná7.png using Guid(ac030827ff30e6e4b9b6e4d4770f66aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '624f83c539db44ff76517306c20567f1') in 0.0756044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná5.png
+  artifactKey: Guid(6c2dfed3f0eff1747834c810ec25685a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná5.png using Guid(6c2dfed3f0eff1747834c810ec25685a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bcd219515cff97de49a536672cf1a831') in 0.1121308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png
+  artifactKey: Guid(096a090e37b531b41a632771300483f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná4.png using Guid(096a090e37b531b41a632771300483f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed53937c645ec4da90cf30acdee8eaa6') in 0.1245443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná2_1.png
+  artifactKey: Guid(095951f2cb63b0d43be86ebd3be1c7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná2_1.png using Guid(095951f2cb63b0d43be86ebd3be1c7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5ec8f4ea90995a59f8d5377af2df40c') in 0.0568604 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná3.png
+  artifactKey: Guid(41cdbb160bc4f9649a45a0c037f4599f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/Sprite_Maná3.png using Guid(41cdbb160bc4f9649a45a0c037f4599f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb35b6ea09fb3a537d133fc83edc8d35') in 0.1028645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 10.37 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6853 unused Assets / (4.4 MB). Loaded Objects now: 7733.
+Memory consumption went from 149.6 MB to 145.2 MB.
+Total: 57.145200 ms (FindLiveObjects: 2.119300 ms CreateObjectMapping: 8.950400 ms MarkObjects: 40.399300 ms  DeleteObjects: 5.672200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  4.002 seconds
+Refreshing native plugins compatible for Editor in 10.68 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  3.038 seconds
+Domain Reload Profiling: 6979ms
+	BeginReloadAssembly (1397ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (78ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (175ms)
+	RebuildCommonClasses (173ms)
+	RebuildNativeTypeToScriptingClass (51ms)
+	initialDomainReloadingComplete (146ms)
+	LoadAllAssembliesAndSetupDomain (2172ms)
+		LoadAssemblies (2493ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (531ms)
+			TypeCache.Refresh (24ms)
+				TypeCache.ScanAssembly (2ms)
+			BuildScriptInfoCaches (464ms)
+			ResolveRequiredComponents (33ms)
+	FinalizeReload (3039ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1929ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (26ms)
+			SetLoadedEditorAssemblies (35ms)
+			BeforeProcessingInitializeOnLoad (732ms)
+			ProcessInitializeOnLoadAttributes (889ms)
+			ProcessInitializeOnLoadMethodAttributes (207ms)
+			AfterProcessingInitializeOnLoad (38ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+Refreshing native plugins compatible for Editor in 8.40 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6864 unused Assets / (4.3 MB). Loaded Objects now: 7735.
+Memory consumption went from 149.3 MB to 145.0 MB.
+Total: 23.254300 ms (FindLiveObjects: 2.522900 ms CreateObjectMapping: 2.682600 ms MarkObjects: 12.294400 ms  DeleteObjects: 5.751600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  4.162 seconds
+Refreshing native plugins compatible for Editor in 23.96 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  2.420 seconds
+Domain Reload Profiling: 6548ms
+	BeginReloadAssembly (859ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (63ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (157ms)
+	RebuildCommonClasses (133ms)
+	RebuildNativeTypeToScriptingClass (52ms)
+	initialDomainReloadingComplete (152ms)
+	LoadAllAssembliesAndSetupDomain (2931ms)
+		LoadAssemblies (2326ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1024ms)
+			TypeCache.Refresh (30ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (946ms)
+			ResolveRequiredComponents (33ms)
+	FinalizeReload (2421ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1933ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (653ms)
+			ProcessInitializeOnLoadAttributes (984ms)
+			ProcessInitializeOnLoadMethodAttributes (234ms)
+			AfterProcessingInitializeOnLoad (46ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (40ms)
+Refreshing native plugins compatible for Editor in 10.39 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6864 unused Assets / (4.9 MB). Loaded Objects now: 7738.
+Memory consumption went from 149.4 MB to 144.5 MB.
+Total: 30.194900 ms (FindLiveObjects: 1.592100 ms CreateObjectMapping: 4.197500 ms MarkObjects: 17.345300 ms  DeleteObjects: 7.057100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 2140.383000 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/ManáBarra_Relleno.controller
+  artifactKey: Guid(6efe49b8c6664c445ad6b5b2b0365c40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/ManáBarra_Relleno.controller using Guid(6efe49b8c6664c445ad6b5b2b0365c40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f27cf4839219998edc6c041a3c7a113') in 0.1908273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.353657 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites
+  artifactKey: Guid(a5be8ca9307be7748a4639be1181164d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites using Guid(a5be8ca9307be7748a4639be1181164d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1c662362efb5f90054efeaff8586f49') in 0.0089444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.730440 seconds.
+  path: Assets/Sprites/HUD/HUD_Maná_Sprites/ManaGastaAnim.anim
+  artifactKey: Guid(001c49198971c0a4a8459487e4f26fdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/HUD/HUD_Maná_Sprites/ManaGastaAnim.anim using Guid(001c49198971c0a4a8459487e4f26fdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '74af569a3cabdf5123bdffe5d3b52c05') in 0.041396 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 

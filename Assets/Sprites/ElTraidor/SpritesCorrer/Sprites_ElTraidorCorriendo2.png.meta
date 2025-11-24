@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 8cd8029bef5a2ba4b86f150c6e124545
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -282985077169290231
+    second: Sprites_ElTraidorCorriendo2_0
+  - first:
+      213: -5300447404834908447
+    second: Sprites_ElTraidorCorriendo2_1
+  - first:
+      213: -6324523902163555804
+    second: Sprites_ElTraidorCorriendo2_2
+  - first:
+      213: 3873660457338475505
+    second: Sprites_ElTraidorCorriendo2_3
+  - first:
+      213: -5505932973824822103
+    second: Sprites_ElTraidorCorriendo2_4
+  - first:
+      213: 7364446900872389546
+    second: Sprites_ElTraidorCorriendo2_5
+  - first:
+      213: 8396359755919269044
+    second: Sprites_ElTraidorCorriendo2_6
+  - first:
+      213: 7237568990018774085
+    second: Sprites_ElTraidorCorriendo2_7
+  - first:
+      213: 1955118843948718676
+    second: Sprites_ElTraidorCorriendo2_8
+  - first:
+      213: -7259985684735094561
+    second: Sprites_ElTraidorCorriendo2_9
+  - first:
+      213: 1094888157488110218
+    second: Sprites_ElTraidorCorriendo2_10
+  - first:
+      213: -3688203101080440261
+    second: Sprites_ElTraidorCorriendo2_11
+  - first:
+      213: -8463781541934169193
+    second: Sprites_ElTraidorCorriendo2_12
+  - first:
+      213: 5055327815467255375
+    second: Sprites_ElTraidorCorriendo2_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 747
+        width: 209
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90486965292a21cf0800000000000000
+      internalID: -282985077169290231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_1
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 753
+        width: 214
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69c241b270176b0800000000000000
+      internalID: -5300447404834908447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_2
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 762
+        width: 250
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae21e0507ca38a0800000000000000
+      internalID: -6324523902163555804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_3
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 766
+        width: 255
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3132499a102c530800000000000000
+      internalID: 3873660457338475505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_4
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 756
+        width: 243
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4bf0ac12ff693b0800000000000000
+      internalID: -5505932973824822103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_5
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 389
+        width: 245
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3a9b51075c33660800000000000000
+      internalID: 7364446900872389546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_6
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 388
+        width: 276
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc14f156bcd58470800000000000000
+      internalID: 8396359755919269044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_7
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 388
+        width: 265
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544a37f66a2017460800000000000000
+      internalID: 7237568990018774085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_8
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 386
+        width: 275
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a5c3bda3af12b10800000000000000
+      internalID: 1955118843948718676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_9
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 391
+        width: 283
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd091fa1c795f3b90800000000000000
+      internalID: -7259985684735094561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 34
+        width: 295
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a5cdf6af2d13f00800000000000000
+      internalID: 1094888157488110218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_11
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 35
+        width: 242
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b323b9c02ded0dcc0800000000000000
+      internalID: -3688203101080440261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_12
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 31
+        width: 233
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7938188d78b9a8a80800000000000000
+      internalID: -8463781541934169193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites_ElTraidorCorriendo2_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 37
+        width: 228
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46c3182dd1282640800000000000000
+      internalID: 5055327815467255375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprites_ElTraidorCorriendo2_0: -282985077169290231
+      Sprites_ElTraidorCorriendo2_1: -5300447404834908447
+      Sprites_ElTraidorCorriendo2_10: 1094888157488110218
+      Sprites_ElTraidorCorriendo2_11: -3688203101080440261
+      Sprites_ElTraidorCorriendo2_12: -8463781541934169193
+      Sprites_ElTraidorCorriendo2_13: 5055327815467255375
+      Sprites_ElTraidorCorriendo2_2: -6324523902163555804
+      Sprites_ElTraidorCorriendo2_3: 3873660457338475505
+      Sprites_ElTraidorCorriendo2_4: -5505932973824822103
+      Sprites_ElTraidorCorriendo2_5: 7364446900872389546
+      Sprites_ElTraidorCorriendo2_6: 8396359755919269044
+      Sprites_ElTraidorCorriendo2_7: 7237568990018774085
+      Sprites_ElTraidorCorriendo2_8: 1955118843948718676
+      Sprites_ElTraidorCorriendo2_9: -7259985684735094561
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

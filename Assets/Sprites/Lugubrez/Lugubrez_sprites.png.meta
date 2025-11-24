@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: ac5441aef3a7f6a4d994a509390e14cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -176027532125707852
+    second: Lugubrez_sprites_0
+  - first:
+      213: 7160824553849906926
+    second: Lugubrez_sprites_1
+  - first:
+      213: 3991347850136516345
+    second: Lugubrez_sprites_2
+  - first:
+      213: 5761051409433615775
+    second: Lugubrez_sprites_3
+  - first:
+      213: 2662414346782237765
+    second: Lugubrez_sprites_4
+  - first:
+      213: -8866924861660616143
+    second: Lugubrez_sprites_5
+  - first:
+      213: 5846396636696377080
+    second: Lugubrez_sprites_6
+  - first:
+      213: 28063382198430972
+    second: Lugubrez_sprites_7
+  - first:
+      213: -8551562186696208252
+    second: Lugubrez_sprites_8
+  - first:
+      213: 4238601538580546203
+    second: Lugubrez_sprites_9
+  - first:
+      213: -8663134189673391948
+    second: Lugubrez_sprites_10
+  - first:
+      213: -2709184780910124150
+    second: Lugubrez_sprites_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lugubrez_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 356
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b165f464ef9e8df0800000000000000
+      internalID: -176027532125707852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 356
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee66e17fdfb506360800000000000000
+      internalID: 7160824553849906926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 356
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f76ef8bd146730800000000000000
+      internalID: 3991347850136516345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 356
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ddd08cbbd53ff40800000000000000
+      internalID: 5761051409433615775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 356
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544ebd80ebbc2f420800000000000000
+      internalID: 2662414346782237765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 7
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aa3aa31da52f480800000000000000
+      internalID: -8866924861660616143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 236
+        width: 40
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6735af3c2922150800000000000000
+      internalID: 5846396636696377080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 7
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc22275f73b36000800000000000000
+      internalID: 28063382198430972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_8
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 250
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4805f43df7fb25980800000000000000
+      internalID: -8551562186696208252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 7
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92848b64a982da30800000000000000
+      internalID: 4238601538580546203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_10
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 7
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8d9fe8a5d56c780800000000000000
+      internalID: -8663134189673391948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugubrez_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 7
+        width: 190
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8325feabca076ad0800000000000000
+      internalID: -2709184780910124150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 830128926f3a42a469796f962c8bad35
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Lugubrez_sprites_0: -176027532125707852
+      Lugubrez_sprites_1: 7160824553849906926
+      Lugubrez_sprites_10: -8663134189673391948
+      Lugubrez_sprites_11: -2709184780910124150
+      Lugubrez_sprites_2: 3991347850136516345
+      Lugubrez_sprites_3: 5761051409433615775
+      Lugubrez_sprites_4: 2662414346782237765
+      Lugubrez_sprites_5: -8866924861660616143
+      Lugubrez_sprites_6: 5846396636696377080
+      Lugubrez_sprites_7: 28063382198430972
+      Lugubrez_sprites_8: -8551562186696208252
+      Lugubrez_sprites_9: 4238601538580546203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

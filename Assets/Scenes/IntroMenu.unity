@@ -285,7 +285,7 @@ MonoBehaviour:
   videoPlayer: {fileID: 678748880}
   logoClip: {fileID: 32900000, guid: 067d2ff733c3e5d479588b1a9012f124, type: 3}
   introClip: {fileID: 32900000, guid: b69acdb385145134b93b8e8e2a1bed1b, type: 3}
-  animationMenuLoop: {fileID: 32900000, guid: d4206e111affe304c8c7a578e910eab2, type: 3}
+  animationMenuLoop: {fileID: 32900000, guid: 03192e67e76a88b4cb861d3d97334b4a, type: 3}
   interactiveMenuPanel: {fileID: 1566944487}
   firstSelectedButton: {fileID: 35515806}
 --- !u!328 &678748880
